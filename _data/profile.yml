@@ -41,13 +41,6 @@ short_bio: >-
   <a href="https://scholar.google.com/citations?hl=zh-CN&user=sdqv6pQAAAAJ&view_op=list_works" target="_blank">Fei Wang (王飞副研究员)</a>. 
   </p>
 
-  <p>My research interests primarily lie in Affective Computing, 3D Vision, and AI for Science, with the following specific focuses:</p>
-  <ul>
-    <li>Multimodal Large Language Models for Affective Computing</li>
-    <li>3D Vision and Computer Graphics</li>
-    <li>AI for Science, such as AI for Psychology and AI for Biology</li>
-  </ul>
-
   <p>Beyond academia, I enjoy mountaineering, hiking, and landscape photography.</p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -65,7 +58,6 @@ education:
   position: >- 
     Master in Computer Technology<br/>
   date: 2027.09 - 
-
 
 experience:
   # - name: Institute of Advanced Technology, University of Science and Technology of China (IAT, USTC)
@@ -92,4 +84,3 @@ awards:
   date: 2024
 - name: Merit Student at Hefei University of Technology
   date: 2024
-
